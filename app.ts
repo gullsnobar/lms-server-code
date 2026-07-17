@@ -32,6 +32,7 @@ const isProd = process.env.NODE_ENV === "production";
 const allowedOrigins = [
   "http://localhost:3000",
   "http://127.0.0.1:3000",
+  "https://lms-client-fawn.vercel.app",
   ...(process.env.ORIGIN || "").split(",").map((o) => o.trim()).filter(Boolean),
 ];
 
